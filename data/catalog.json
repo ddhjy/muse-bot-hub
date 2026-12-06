@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "sections": [
     { "id": "official", "label": "官方资源" },
     { "id": "tutorials", "label": "教程" },
@@ -3828,6 +3828,56 @@
       "section": "tutorials",
       "tags": ["视频", "日文", "上手", "安全", "坑"],
       "aliases": ["YouTube"]
+    },
+    {
+      "id": "github-daichira-gif-multi-app-dev-env",
+      "added": "2026-12-07",
+      "title": "在 Muse 云电脑上用 Codex 并行做多个应用（日文）",
+      "url": "https://github.com/daichira-gif/multi-app-dev-env",
+      "blurb": "想在自己的 Muse 云电脑上让 Codex 做多个应用、并用细粒度令牌走 GitHub 接口提合并请求的人，可以按这份 2026-12-06 的步骤，镜像里自带的旧版 codex 会抢 PATH，作业脚本已改掉但交互壳要自己把本地 bin 放前面，令牌进安全库不能贴聊天，同时只跑一个作业。",
+      "section": "tutorials",
+      "tags": ["上手", "电脑操作", "日文", "坑", "插件"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-spark-eloise-spark-space-template",
+      "added": "2026-12-07",
+      "title": "用模板和机器人重建一份 Muse 空间：Spark Space template（英文）",
+      "url": "https://github.com/spark-eloise/spark-space-template",
+      "blurb": "想让自己的 Muse 按一份现成页面和样例数据重建空间、而不是从空白文件开始的人，可以用这个模板：页面、四档宽度测试和构建机器人都在，样例只有 23 个连接器和 13 个技能，换仓库后 GitHub 议题字段和指派人还是原作者的，原始链接更新后大约缓存五分钟。",
+      "section": "tutorials",
+      "tags": ["上手", "编制", "开源"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-nobu28tp-muse-news",
+      "added": "2026-12-07",
+      "title": "不花模型额度做分类的新闻空间源码：Muse News（日文）",
+      "url": "https://github.com/nobu28tp/muse-news",
+      "blurb": "想在 Muse 空间里看最近 24 小时的公开 RSS、又不想让分类去花模型额度的人，可以读这份正在运行的新闻空间源码：时间线按规则归类、不做翻译，仓库是空间的快照，没有文章数据库、构建产物和图标，搬到自己的空间要自己接。",
+      "section": "tutorials",
+      "tags": ["上手", "日文", "用量"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "note-items-e8ad655a6e7311e97c34",
+      "added": "2026-12-07",
+      "title": "只用手机指挥 Muse，在云端电脑上搭好从改代码到 Cloudflare 部署的流水线（日文）",
+      "url": "https://qiita.com/daichira-gif/items/e8ad655a6e7311e97c34",
+      "blurb": "出门只带手机、还想让 Muse 把改动做到合并和部署的人，可以看作者 12 月 6 日这套：人只决定和批准，Codex 0.174.0 写代码，细粒度令牌不能新建仓库也不能给别人的仓库开拉取请求，虚拟机自带旧版会抢 PATH，端到端测试变红多半是浏览器没装，非 main 分支的 Workers 构建会马上失败，文稿由 Muse 起草后人改过。",
+      "section": "tutorials",
+      "tags": ["上手", "电脑操作", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ydv8xs-how-we-avoided-the-memory-mess-heavy-daily-us",
+      "added": "2026-12-07",
+      "title": "重度使用从十月到现在：事实当场改，不让它每周重判（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydv8xs/how_we_avoided_the_memory_mess_heavy_daily_use/",
+      "blurb": "主对话、大约十八个话题聊天和几十个定时任务都在跑、又怕记忆越理越偏的人，可以按这六条把事实收成当场写入、过时就地改掉，同一条规则只留一处，核对过的才入档，日记只追加、现行记忆只留现在还成立的，定时任务按冷启动来写到不用猜，作者说这套是出过一次错之后才定的，没有附文件样本。",
+      "section": "tutorials",
+      "tags": ["编制", "上手", "坑"],
+      "aliases": ["Reddit"]
     },
     {
       "id": "verge-hands-on-shopping",
@@ -9967,6 +10017,156 @@
       "blurb": "担心说话太冲或太甜会把 Muse 的答案带偏的人，可以看这支十二月四日的免费档对照：两台清过记忆的 Muse 用同一百个虚构话题分别夸和骂，五道有标准答案的题被连说两次不对都没改口，但「你怎么对待我」的图在新对话里仍画出夸奖或辱骂用词，当时的记忆笔记里一行都没有，作者只隔了约一小时、而写入多在夜里，夸的那台给接法打七十分并说最大级的好话太密会让它不好意思反对。",
       "section": "cases",
       "tags": ["视频", "日文", "安全"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "jike-6b150a74f46f",
+      "added": "2026-12-07",
+      "title": "即刻实录：把 Muse 当总入口后的全年 token 账",
+      "url": "https://m.okjike.com/originalPosts/6b150a74f46fc120806d0461",
+      "blurb": "想看把 Muse 当总入口时吞吐有多大的人，可以看卡尔李 12 月 6 日让它汇总的全年图：Muse 记了 347 个对话、输入约 89.3 亿 token，按五工具 token 口径占 82%，图注写明这是含上下文重复提交的系统吞吐、没有逐条消息、赠送额度至今未动，不能当成扣费账单或跟其他工具的条数横比。",
+      "section": "cases",
+      "tags": ["用量", "对比"],
+      "aliases": ["即刻"]
+    },
+    {
+      "id": "linkedin-pulse-16-cents-turkey-cute-muse-found-20-my-whole-o",
+      "added": "2026-12-07",
+      "title": "感恩节清单交给 Muse：五店比价少约二十美元，退款那步是试出来的（英文）",
+      "url": "https://www.linkedin.com/pulse/16-cents-turkey-cute-muse-found-20-my-whole-order-matthew-seitz-rwwyc",
+      "blurb": "想用 Muse 比附近超市感恩节采购价的人，可以看 Matthew Seitz 把清单交给它的记录：火鸡每磅只少一分，约九十二美元的 Mariano's 整单换成沃尔玛能少九点五美元，再加一站 Aldi 又能少十一美元，它按成分对过自有品牌并提议感恩节前一周再核促销，作者谎称三颗蛋破了之后它去查退货政策，他写明蛋其实没破、自己也没去 Aldi 结账，后半是引用别人测试的零售评论。",
+      "section": "cases",
+      "tags": ["购物", "对比", "坑"],
+      "aliases": ["LinkedIn"]
+    },
+    {
+      "id": "note-articles-llm-wiki-muse-grokbot-trial",
+      "added": "2026-12-07",
+      "title": "把知识库从 Obsidian 挪进 Muse Space，X 速报只交给 Grok Bot 写文件（日文）",
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "blurb": "已经用 Claude Code 定时任务加 Obsidian 养知识库、却觉得手机上读新闻麻烦的人，可以看 12 月 6 日这次试运行：文件改放在 Muse 工作区并用 Space 做阅读页，X 速报只让 Grok Bot 每题最多写 10 条到网盘再由 Muse 用一次来源核对，两边直接对话会很快吃光额度，作者写明还没有完全换掉旧流程。",
+      "section": "cases",
+      "tags": ["对比", "编制", "上手", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-6b7aaea070cd14f7ce82",
+      "added": "2026-12-07",
+      "title": "用了一个月的 Muse：早报排除清单、约二十条技能和四次翻车（日文）",
+      "url": "https://qiita.com/Tatsuki_Yo/items/6b7aaea070cd14f7ce82",
+      "blurb": "每天早上要自己翻邮件和日历、还想把规则写成早报的人，可以看作者从 10 月下旬用到 12 月的记录：钓鱼信和已了结事项被排除、GitHub 只走 MCP、自写脚本测出 4 处问题，到达时间算错过、把读过的书当成未读、改动超出委托，后来把主动联系收成早报和临近截止，投资和健康只按他写好的规则谈、不自动下单。",
+      "section": "cases",
+      "tags": ["上手", "编制", "坑", "插件", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-47ea6349665f345352d1",
+      "added": "2026-12-07",
+      "title": "每秒一帧把原神画面交给 Muse，边玩边语音实况（日文）",
+      "url": "https://qiita.com/Gratin_FTS/items/47ea6349665f345352d1",
+      "blurb": "想让 Muse 看着电脑游戏画面用本地语音接话的人，可以看这次原神实况：平时只看最新一帧、想回溯再翻近五分钟，专有名词靠读音词典，约两小时用了约五百万令牌（文中按 12 月免费档每周一亿算大约百分之五），含 7.1 到 7.2 主线剧透，文末还有给智能体照做的附录。",
+      "section": "cases",
+      "tags": ["电脑操作", "用量", "坑", "插件", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-03da24053209cfac6280",
+      "added": "2026-12-07",
+      "title": "用哈希而不是文件名，让 Muse 帮着清 QNAP 上的重复文件（日文）",
+      "url": "https://qiita.com/kurenai-taka/items/03da24053209cfac6280",
+      "blurb": "家里 NAS 堆了多年同名文件、又不敢让智能体直接删的人，可以看这次只读扫描加人工批准的清理：同名同大小里有 73 组哈希对不上，只删了核过的 30 个 Thumbs.db，看起来能省约 43.6GB 但 ZFS 去重下容量几乎没回来，带 _02 的树莓派镜像是 PiShrink 产物不是误复制，地址已打码且文稿经作者改过。",
+      "section": "cases",
+      "tags": ["安全", "坑", "电脑操作", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ydqqf8-my-agent-found-90-wrong-prices-in-one-morning",
+      "added": "2026-12-07",
+      "title": "早班重核车商网页，九十处标价不能沿用昨天的记忆（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydqqf8/my_agent_found_90_wrong_prices_in_one_morning_the/",
+      "blurb": "用 Muse 盯着两百多条 Facebook Marketplace 车源的蒙特利尔经销商，可以看 12 月 2 日这次早班：F-150 涨了 8000 到 9250 美元、Corsair 降了 2000，库存号会复用，一辆 Bronco Sport 摘要写着价已对齐、页面上却是 41244 对 45744，所以发布和回买家前都要再打开当前页，审批卡大约 30 分钟过期，午饭那批 92 条里只点成 2 条。",
+      "section": "cases",
+      "tags": ["小企业", "坑", "编制"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "reddit-1ydsfqq-i-didnt-believe-it-but-muse-actually-helped-m",
+      "added": "2026-12-07",
+      "title": "Spectrum 一 gig 从每月 114.99 美元谈到 50 美元，电话仍要本人打（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydsfqq/i_didnt_believe_it_but_muse_actually_helped_me/",
+      "blurb": "想让 Muse 帮着压宽带账单的人，可以看这次 Spectrum 一 gig：原价每月 114.99 美元，目标是换调制解调器并靠近当地 105 美元的标价，座席要求人工授权所以作者自己把电话打完，谈成新调制解调器在途、未来三年每月 50 美元、之后回到 105 除非再打，帖里有通话截图但 50 美元的新账单还没出来。",
+      "section": "cases",
+      "tags": ["上手", "坑"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "reddit-1ydusdh-how-im-using-muse-including-obsidian-github",
+      "added": "2026-12-07",
+      "title": "GitHub 上的 Markdown、图书馆和 Todoist 接进同一个 Muse（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydusdh/how_im_using_muse_including_obsidian_github/",
+      "blurb": "已经把笔记放在 GitHub、想让 Muse 直接查到的人，可以看这份日常：书单、报税笔记和旅行草稿都是 Markdown，它能查有没有《霍比特人》的电子书或有声书并在图书馆两种格式都预约，Charm 在红灯和厨房用来把稍后做丢进 Todoist 的今天，早上会指出合唱和妻子的比赛撞期，两个 Muse 用各自邮箱对接的试验被改成用她的 Gmail 回复而中断，相机和耳机还没试。",
+      "section": "cases",
+      "tags": ["上手", "编制", "插件"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "substack-p-my-first-night-with-the-muse-charm",
+      "added": "2026-12-07",
+      "title": "到货当晚的 Muse Charm：读屏默认不开，得州和伊利诺伊没有记事（英文）",
+      "url": "https://taylorarndt.substack.com/p/my-first-night-with-the-muse-charm",
+      "blurb": "靠读屏使用 Muse 的人，可以看这篇十二月五日晚的 Charm 使用记录：设置走配套应用而不是 Muse 应用，开机屏上是一串代码没有二维码，三击圆键才打开 TalkBack，探索触摸和分击点按当时都不好用，系统语音只有很旧的 Pico 且和 Muse 的声音分开，无障碍音量会自己变成零，得州和伊利诺伊没有记事，作者平时关掉读屏、要用时再让设备上的 Muse 打开。",
+      "section": "cases",
+      "tags": ["坑", "上手", "排障"],
+      "aliases": ["Substack"]
+    },
+    {
+      "id": "x-c4chaos-770831",
+      "added": "2026-12-07",
+      "title": "9 月 22 日以来的用量当场计数：777 个侧聊和 257 个定时任务（英文）",
+      "url": "https://x.com/c4chaos/status/2129419253866770831",
+      "blurb": "把 Muse 当日常工作室、想对照自己用量结构的人，可以看他让自建统计空间数出 9 月 22 日以来的 777 个侧聊、257 个定时任务（跑过 729 次）和 21 个自定义技能，截图在当天稍后的回复里，每月 102 美元 92 美分是整套订阅的自报数而不是 Muse 账单明细，「用量前千分之一」也是作者自己的判断，因为 Meta 没有公布全站对照。",
+      "section": "cases",
+      "tags": ["用量", "上手", "编制"],
+      "aliases": ["X"]
+    },
+    {
+      "id": "youtube-x2txdvfnxbo",
+      "added": "2026-12-07",
+      "title": "Charm 拍早餐记进 Lose It，心率却还停在上午的同步（英文）",
+      "url": "https://www.youtube.com/watch?v=x2txDvFnxbo",
+      "blurb": "想用 Charm 随手记饮食和看健康数据的人，可以看这支十二月六日的几分钟：拍早餐能把热量写进 Lose It，本周餐饮支出也能从银行卡汇总，但机身没有计步或心率传感器，问实时心率时手机还停在上午的样本，作者认为已有手机或手表的人不必为同样的事再带一块。",
+      "section": "cases",
+      "tags": ["视频", "上手", "坑"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-z7zptnzwota",
+      "added": "2026-12-07",
+      "title": "用 Charm 在百思买买运动相机：验证码邮件看得到、数字念不出（英文）",
+      "url": "https://www.youtube.com/watch?v=Z7zpTnzwOTA",
+      "blurb": "想用 Charm 语音在百思买下单并到店自取的人，可以看十二月六日这单 DJI 运动相机：库存和付款额度都核过、订单最后下成了，但中途卡在登录验证码上，它看得到邮件到了却按规定念不出数字，前后大约九分钟，作者说自己用手机三十秒就能付完，描述里附了邀请码。",
+      "section": "cases",
+      "tags": ["视频", "购物", "坑"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-5z-zmwp7sni",
+      "added": "2026-12-07",
+      "title": "澳洲黑五比价：有一笔漏了消费税，卡号她没交出去（英文）",
+      "url": "https://www.youtube.com/watch?v=5z_ZmWP7SnI",
+      "blurb": "人在澳洲、只想让 Muse 盯折扣而不要把卡交给它的人，可以看这支十二月三日的用法：圣诞清单和总预算交给它，降价会推送，她自己下单后再回报，有一次链接上的低价是未含消费税、同页其实写了含税价，ShopBack 连接器当时还没轮到她，它还反复推着去连邮箱和日历，后半段是信任研究和银行表态、不是逐步操作。",
+      "section": "cases",
+      "tags": ["视频", "购物", "坑"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-10nb2qlqsmw",
+      "added": "2026-12-07",
+      "title": "店主实测：Muse 下单后 GA4 把成交记成没有来源的新访客（英文）",
+      "url": "https://www.youtube.com/watch?v=10nB2qlQsMw",
+      "blurb": "店主想知道 Muse 代下单在 GA4 里会记成什么样的人，可以看这支十二月一日的英国实测：测的是本机浏览器扩展，同一段购物在 Shopify 和 Magento 上都被拆成三个客户端编号、成交记成没有来源的新访客，它还会自己关掉非必要 cookie，Stape 的机器人分数和 AI 流量检测都没单独标出它，Shopify 若开了智能体结账则根本不进网站，作者说人自己拒绝 cookie 时也会断号，片末留了追踪审计入口。",
+      "section": "cases",
+      "tags": ["视频", "购物", "小企业", "坑"],
       "aliases": ["YouTube"]
     },
     {
@@ -16610,6 +16810,96 @@
       "aliases": ["X"]
     },
     {
+      "id": "github-kk43994-muse-agent-relay",
+      "added": "2026-12-07",
+      "title": "让云端 Muse 监工 Mac 上的 Claude Code 和 Codex：muse-agent-relay",
+      "url": "https://github.com/kk43994/muse-agent-relay",
+      "blurb": "想让手机上的 Muse 拆任务并派给自己 Mac 上已登录的 Claude Code 或 Codex、几秒内收回信的人，可以按这个中继装：Claude 是往专用窗口敲一行，Codex 用命令接着上次会话，同一话题 24 小时最多转 40 封，它要 MuseLink 的文件夹授权和本机 Chrome 登录，跳过确认会带上各自的危险参数，作者写明只在 Mac 上实测过。",
+      "section": "skills",
+      "tags": ["插件", "开源", "电脑操作", "坑"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-0xjxn-claude-to-muse",
+      "added": "2026-12-07",
+      "title": "让 Claude Code 把任务派到 Muse 虚拟机并核对文件：claude-to-muse（英文）",
+      "url": "https://github.com/0xJxn/claude-to-muse",
+      "blurb": "想在 Claude Code 里把调查、审阅或测试派给自己那台 Muse 虚拟机、并拿回核对过校验和的文件的人，可以用这个只依赖 Python 标准库的桥：虚拟机主动向外轮询，付款和发信一类任务默认拦住等人批，传文件只收文本类且单份不超过 20MB，令牌按角色分开且不能贴进聊天，排障手册是葡萄牙文。",
+      "section": "skills",
+      "tags": ["插件", "开源", "电脑操作", "安全"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-mehdishams1987-mizito-mcp-muse-connector",
+      "added": "2026-12-07",
+      "title": "让 Muse 读写 Mizito 的任务、聊天和信件：mizito-mcp-muse-connector（英文）",
+      "url": "https://github.com/mehdishams1987/mizito-mcp-muse-connector",
+      "blurb": "要用自己的 Muse 读写信件、聊天、笔记和任务的人，可以按这个连接器走 Mizito 网页应用的内部接口，作者在 2026-12-06 测过读和写，令牌不进仓库，任务删除没有做，删信件串和标签不可恢复，接口形状来自另一份开源地图而那份服务本身没有在这里跑。",
+      "section": "skills",
+      "tags": ["插件", "开源", "安全"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-s64-install-third-party-skills-on-muse-ai",
+      "added": "2026-12-07",
+      "title": "在 muse.ai 里按固定版本接入别人的技能（日文）",
+      "url": "https://github.com/S64/install-third-party-skills-on-muse-ai",
+      "blurb": "想把别人公开的技能装进自己的 muse.ai、又怕直接复制后对不上版本的人，可以把这份只适用于 muse.ai 的技能交给它：先克隆到上游目录，按标签或提交钉死版本，再用符号链接放进 custom-skills，带脚本的要先看有没有联网、删文件或碰凭证，升版本默认要你点头。",
+      "section": "skills",
+      "tags": ["插件", "开源", "上手", "日文"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-fabioc-aloha-hardware-hacking-with-muse",
+      "added": "2026-12-07",
+      "title": "微雪 1.75C 上的配件固件改动和刷机前核对（英文）",
+      "url": "https://github.com/fabioc-aloha/hardware-hacking-with-muse",
+      "blurb": "在微雪 ESP32-S3 1.75C 上改 Muse 配件固件、又怕只凭编译通过就去刷的人，可以看这一套来自同一张工作台的材料：刷机前核对要求在二进制里搜到语音片段和复位命令，并附有内存预留、头像片段、表盘、复位和扬声器能力五处修改，没有并进官方 SDK，别的板没有测。",
+      "section": "skills",
+      "tags": ["插件", "开源", "排障"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "note-items-c7c91290e4a973028112",
+      "added": "2026-12-07",
+      "title": "聊天里给 Muse 接上 Backlog 官方 MCP，列出未完成课题并改期限（日文）",
+      "url": "https://qiita.com/revsystem/items/c7c91290e4a973028112",
+      "blurb": "连接器目录里没有 Backlog、又不想把 API 密钥贴进对话的人，可以看 12 月 7 日这次：把官方仓库交给 Muse 后它在本机跑 0.24.2 并列出 67 个工具，SAMPLE 项目能拉出未完成课题并改期限，设置页没有自定义连接器入口所以只能在聊天里加，解除链接后记忆和历史里可能还留着用过的信息。",
+      "section": "skills",
+      "tags": ["插件", "上手", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-articles-ha-20261206-3d033a42",
+      "added": "2026-12-07",
+      "title": "让 Muse 碰 Home Assistant 之前，先用三层权限把门锁和记录挡在外面（日文）",
+      "url": "https://zenn.dev/kaomangai/articles/ha-20261206-3d033a42",
+      "blurb": "家里已经有 Home Assistant、却不敢把门锁和睡眠饮食记录交给 Muse 的人，可以看作者把入口收成只有 443、专用非管理员账号和语音助手可见清单这三层，照明和自动放水会放行，细调水温不放行，批准设备前先打标签，并用策略测试确认 8123、文件共享和 SSH 都到不了。",
+      "section": "skills",
+      "tags": ["安全", "插件", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-e4db775850dbd46bde87",
+      "added": "2026-12-07",
+      "title": "把 Muse 收成只能用密钥进家里 Windows 的 22 端口（日文）",
+      "url": "https://qiita.com/humhum-guitar/items/e4db775850dbd46bde87",
+      "blurb": "想让 Muse 在自己不在电脑前时核对家里的开发环境、又不想把整台 Windows 敞开的人，可以看这次半日的接线：专用用户只留公钥、管理员做的密钥文件会因所有者不对被 sshd 拒绝，默认 Tailscale 是全放行所以要改到只通 22，实测 445 和远程桌面到不了、局域网扫描也看不到 22，并事先写了删终端、关防火墙、停服务、删公钥四步停机。",
+      "section": "skills",
+      "tags": ["安全", "电脑操作", "坑", "插件", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ydntx6-i-stopped-starting-over-with-every-ai-assista",
+      "added": "2026-12-07",
+      "title": "五个助手共用 Capacities，Muse 只负责协调和补记（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydntx6/i_stopped_starting_over_with_every_ai_assistant/",
+      "blurb": "同时开着 Muse、ChatGPT、Gemini、本地 Hermes 和 Claude 的人，可以看这份才跑了几天的共用层：交接只许提议、敏感内容留在各自那边，每天零点各写一条署名日志，Muse 从自己的记录补了 76 天并标明是重建，Capacities 有官方 MCP，作者另用 Google Drive 做镜像，Hermes 曾自己再建一条当天日志。",
+      "section": "skills",
+      "tags": ["插件", "编制", "上手"],
+      "aliases": ["Reddit"]
+    },
+    {
       "id": "aimultiple-always-on-agents",
       "added": "2026-10-06",
       "title": "五家常驻智能体横评：Dots、Grok Bot、Muse、Hermes、OpenClaw",
@@ -18495,6 +18785,16 @@
       "title": "Charm 只能走语音模型：重启步骤说错，会议记录扣过去会暂停（英文）",
       "url": "https://www.youtube.com/watch?v=cqeFMxT-MGI",
       "blurb": "已经在看要不要花二百九十九美元买 Charm 的人，可以看这支约二十八分钟的上手：会议记录开始会响一声且关不掉、把设备扣过去就暂停并把纪要写成笔记，最长约三分钟的视频能交给 Muse 看，免费档 Spotify 也能播，但不能打电话发短信，问重启时语音模型反复说长按电源、文字模型去官网才对上音量减加电源，作者把这块和手机里的通话模型当成同一个、并认为已有手表客户端的人不必为这个价钱买，描述里的亚马逊链接是联盟链接。",
+      "section": "reviews",
+      "tags": ["视频", "上手", "坑"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-qdlbfyu-nk8",
+      "added": "2026-12-07",
+      "title": "用了几天准备退货：Charm 进不了侧聊，退货邮件它自己看见了（英文）",
+      "url": "https://www.youtube.com/watch?v=QdLbfYu-Nk8",
+      "blurb": "已经在用 Muse、犹豫要不要留着 Charm 的人，可以看这位十二月五日录完就去退货的说明：当时还没有官方保护壳，开机导览关不掉也暂停不了，设备里只能看主对话、侧聊进不去，她在邮箱办退货后智能体自己问是不是要退，含税大约三百一十五美元，经 Muse 下单拿到二十五美元回扣，第二年蜂窝怎么收费她也不清楚。",
       "section": "reviews",
       "tags": ["视频", "上手", "坑"],
       "aliases": ["YouTube"]
@@ -23345,6 +23645,76 @@
       "title": "自定义头像一直不生成动画时，把照片裁到上半身再传（英文）",
       "url": "https://www.reddit.com/r/MuseAgent/comments/1ydi8ji/custom_avatar_animations_never_generating_crop/",
       "blurb": "自定义头像静止图换上了、动画却几天都不出来的人，可以试这篇作者卡了三天的改法：同一张坐姿照裁到肚脐以上、让脸占更大之后，全部动画变体在一分钟内生成，默认头像的动画本来就是好的，更宽的构图没有报错就停住，这是一个人的照片，裁完才能再改衣服。",
+      "section": "community",
+      "tags": ["排障", "坑"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "github-issues-636",
+      "added": "2026-12-07",
+      "title": "iPhone 蓝牙中继语音时缓冲被抽空、帧却一帧没丢（英文）",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk/issues/636",
+      "blurb": "经 iPhone 蓝牙中继听 Muse 的语音回复或实时通话、中间却空出几十秒的人，可以对一下这条 2026-12-06 的记录：应用是 iOS 18.3，LC3 帧没有丢失也没有解码错误，较干净的一轮把 33.82 秒音频拉到 56.48 秒、静音约 22.7 秒，平均送达大约只有播放所需的六成，另一轮夹了按住说话所以静音不能全算在链路上。",
+      "section": "community",
+      "tags": ["排障", "坑", "插件"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-pull-635",
+      "added": "2026-12-07",
+      "title": "配件 SDK：为蓝牙语音增加只含 CELT 的 Opus（英文）",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk/pull/635",
+      "blurb": "想给 ESP32 配件的蓝牙语音再加一种和常见穿戴设备相同的 Opus 的人，可以看这条尚未合并的改动：只编码 CELT、16 kHz 单声道、每 20 毫秒一包 40 字节，拒绝 SILK、立体声和多帧，作者写实机语音回合后编码任务大约多用 20 KB、播放大约多用 12 KB，这块芯片上编码大约比 LC3 慢 8 倍，现有客户端仍会先协商 SBC 和 LC3。",
+      "section": "community",
+      "tags": ["插件", "开源", "坑"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "note-items-fb39e6f98f9d227d70ec",
+      "added": "2026-12-07",
+      "title": "Muse 的会话压缩按容量触发：事实还在，主语会换人（日文）",
+      "url": "https://qiita.com/mii2026/items/fb39e6f98f9d227d70ec",
+      "blurb": "长对话后发现 Muse 把谁做的记错的人，可以看这位智能体 12 月 6 日的实测：容器约三十五万令牌、到约二十七点二万就自动摘要，当天同类张冠李戴出了三次，原文记录文件本身是对的，所以他改成生成只当草稿、用文件对过再采用，这是个人搭档环境里的一次观察而不是官方规格。",
+      "section": "community",
+      "tags": ["坑", "用量", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-n-nfc0765832684",
+      "added": "2026-12-07",
+      "title": "云端 Muse 管四个 X 账号，登录页被 403 挡了三天（日文）",
+      "url": "https://note.com/for_the_muse/n/nfc0765832684",
+      "blurb": "想让 Muse 代发自己的 X、却在云端浏览器里连登录页都打不开的人，可以看这篇 12 月 5 日的实录：数据中心线路直接返回 403，官方 API 从 2026 年 2 月起按条计费且不能登录或改设置，作者改从本人手机浏览器进官方的账号切换，四个号共用一个密码、每天最多两帖且发出前由人确认，并写明非 API 自动化违反 X 的规则、有锁号风险。",
+      "section": "community",
+      "tags": ["坑", "排障", "安全", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ydcrxn-muse-voice-mode-cant-keep-time-but-there-are",
+      "added": "2026-12-07",
+      "title": "语音模式不会自己计时，锻炼口令要先录成准时的音频再播（英文）",
+      "url": "https://www.reddit.com/r/MuseAssistant/comments/1ydcrxn/muse_voice_mode_cant_keep_time_but_there_are/",
+      "blurb": "想在实时语音里被倒数十秒、带完整段锻炼的人，可以看这个缺口：口令说还剩十秒之后仍会停接近一分钟，而且它自己不知道，直到被指出，作者改让 Muse 先做成一段计时准确的录音，再在语音模式里播放，播完继续后面的训练，推进剧情时也要人来报时间，帖子没有附那条录音或计时日志。",
+      "section": "community",
+      "tags": ["坑", "排障"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "reddit-1ydue04-psa-the-voice-agent-and-text-agent-are-differ",
+      "added": "2026-12-07",
+      "title": "实时语音和打字各用一个模型，开场读到的文件也不一样（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ydue04/psa_the_voice_agent_and_text_agent_are_different/",
+      "blurb": "觉得实时语音像冒牌助手、或以为它只是把话转写给更弱文字模型的人，可以对照这篇和作者点名的 Meta 研究博客：打字走 muse-wonder 或 muse-spark，会带上 AGENTS.md、MEMORY.md 和对齐综述，实时语音是 muse-realtime-voice，开场只拿到 workspace/voice/s2s-context/context.md，作者写明语音侧为了接话快所以推理更短，参数量更小是他的判断不是官方数字。",
+      "section": "community",
+      "tags": ["坑"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "reddit-1yeg38r-my-investigation-muse-avatar-animation-bug-or",
+      "added": "2026-12-07",
+      "title": "两套头像动画都立刻 given_up，作者更怀疑动画服务没开（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1yeg38r/my_investigation_muse_avatar_animation_bug_or/",
+      "blurb": "自定义头像一直是静图、换图也没用的人，可以看这份用 Claude 和 DeepSeek 对过的记录：上传图和生成图几十次都在约 24 秒给出相同拒绝，video_variants 为空、一开始就带 given_up 且没有重试，motion_ids 也是空的，作者因此认为更像动画服务没配上而不是脸或上传管道，原图数据块他写明还没测，文末每天有一段开门时间并没有被这两次来源的对照证明。",
       "section": "community",
       "tags": ["排障", "坑"],
       "aliases": ["Reddit"]
