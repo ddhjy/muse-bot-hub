@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sections": [
     { "id": "official", "label": "官方资源" },
     { "id": "tutorials", "label": "教程" },
@@ -4927,6 +4927,66 @@
       "blurb": "人在韩国、想先看别人的用法在自己账号上还成不成立的人，可以看他把十条海外用法对着画面做完，包括先要计划再执行、打开记忆文件、海报上多出来的字要另下一句删掉、把少通知的三条写进灵魂，以及用云端电脑把片子接起来，提示词在简介里，每条有没有做成以他这次的画面为准。",
       "section": "tutorials",
       "tags": ["视频", "上手", "电脑操作", "插件"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "github-paul090515-muse-whitepaper",
+      "added": "2026-12-25",
+      "title": "Muse 使用白皮书：用一场河畔摄影散步串起二十课",
+      "url": "https://github.com/Paul090515/muse-whitepaper",
+      "blurb": "刚登录、想按课把对话、文件、Mac 权限、提醒和隐私走一遍的人，可以读这二十篇图文和三组练习，例子是一场虚构的河畔摄影散步，以 Mac 为主，开头只要文字对话，文中没有邀请码，界面若已改过仍以你账号里看到的为准。",
+      "section": "tutorials",
+      "tags": ["上手", "文档", "电脑操作"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "blog-kaki-letting-muse-keep-reading-your-health-data-how-to",
+      "added": "2026-12-25",
+      "title": "把 Google Health 的测试同意改成正式发布，免得每周重授权给 Muse（英文）",
+      "url": "https://dev.to/kaki/letting-muse-keep-reading-your-health-data-how-to-stop-re-granting-google-health-access-every-week-4g61",
+      "blurb": "已经让 Muse 每天读 Google Health、却被测试状态刷新令牌每 7 天打断的人，可以按文中 6 步把 OAuth 同意屏幕改成不提交审核的正式发布，并用只放说明的公开 GitHub 仓库填上主页和隐私政策地址，作者还没确认新令牌能否熬过 7 天，同意回调仍会停在本机 127.0.0.1。",
+      "section": "tutorials",
+      "tags": ["排障", "上手", "坑"],
+      "aliases": ["Medium"]
+    },
+    {
+      "id": "note-articles-muse-commute-flap-board",
+      "added": "2026-12-25",
+      "title": "Space 里的通勤时刻表会按当前位置换成公交或车站（日文）",
+      "url": "https://zenn.dev/naga1021/articles/muse-commute-flap-board",
+      "blurb": "想在 Muse 的 Space 里做只显示自己那几班车的时刻表的人，可以看 12 月 24 日这版：打开时按当前位置在附近公交和车站之间切换，上午优先去程、下午优先回程，外观做成京急旧翻牌发车牌，大约两小时、二十多轮短对话完成，截图里的站名和时刻换成了公开示例，车辆编组数官方时刻表没有就没显示，数据按每年改点更新一次而不是每天拉。",
+      "section": "tutorials",
+      "tags": ["上手", "编制", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ysdiih-workarounds-for-muse-voice-chat",
+      "added": "2026-12-25",
+      "title": "语音通话里把重活交回主聊天，并在挂断后审计（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ysdiih/workarounds_for_muse_voice_chat/",
+      "blurb": "觉得实时语音记不住主聊天的上下文、又不想在开车时听长汇报的人，可以按这篇设两句口令，把要动工具的事立刻交回主聊天，或把不适合中途做的事先挂起，并在每次通话后核对事实和未核实的决定，给每条挂起事项要么排上负责人和日期要么在回执里明确丢掉；作者在十二月二十四日承认软事项曾只被写成已记下就再也没回来，各端口令是否同样生效帖里没有逐项验证。",
+      "section": "tutorials",
+      "tags": ["上手", "坑", "编制"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "youtube-grjlwvi21gg",
+      "added": "2026-12-25",
+      "title": "把 Muse 云电脑磁盘做成约 150GB 的私人网盘",
+      "url": "https://www.youtube.com/watch?v=GRjlwvI21gg",
+      "blurb": "想把 Muse 配给每人的云电脑磁盘当私人网盘的人，可以跟着看新建对话、先让它报磁盘容量，再生成能上传、预览和分文件夹的页面，片中提醒没有分享功能、文件仍在这台云主机上，描述里附了主机商家链接。",
+      "section": "tutorials",
+      "tags": ["视频", "电脑操作", "上手", "安全"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-uo9coaf2nng",
+      "added": "2026-12-25",
+      "title": "Muse 把两人晚餐加进外卖购物车后停在未付款（英文）",
+      "url": "https://www.youtube.com/watch?v=uo9coAF2nng",
+      "blurb": "想知道 Muse 连上外卖应用后会不会自己付钱的人，可以看他把两人素食、四十分钟内送到的第二项加进购物车并停在未下单，邮件和降价监视的提示词也写明先不要发送或购买，Muse Network 那段他标明还没和朋友实测，描述末尾有邀请码。",
+      "section": "tutorials",
+      "tags": ["视频", "购物", "上手", "安全"],
       "aliases": ["YouTube"]
     },
     {
@@ -13098,6 +13158,136 @@
       "section": "cases",
       "tags": ["上手", "日文"],
       "aliases": ["X"]
+    },
+    {
+      "id": "github-mori-tt-muse-operations-slides",
+      "added": "2026-12-25",
+      "title": "从秘书改成运营担当之后：两周定时任务与看板实录（日文）",
+      "url": "https://github.com/mori-tt/muse-operations-slides",
+      "blurb": "已经让 Muse 跑定时任务和看板、想看两周后哪些规矩留下来的人，可以翻这份公开幻灯片：看板记下 31 个空间、175 条活动和 247 个尚未删除的 GitHub 仓库，GitHub 到 Zenn 的关联加到第 3 个仓库后对方不再识别，顾客姓名、个人邮箱和余额不要写进记录。",
+      "section": "cases",
+      "tags": ["上手", "坑", "日文"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "hn-item-2",
+      "added": "2026-12-25",
+      "title": "HN 讨论：连上配偶的 Muse 后用 Spaces 做家庭小网页，并导出再清空提醒事项（英文）",
+      "url": "https://news.ycombinator.com/item?id=51024193",
+      "blurb": "想用 Muse Network 和家人的智能体互通、或想一次性清掉多年提醒事项的人，可以看 12 月 23 日这条跟帖：连上配偶的 Muse 后，智能体先请他按细项说明愿意分享的范围并给了几组规则，Spaces 被用来做能存状态、能管权限的家庭小网页，授予提醒事项权限后先导出 CSV、经他同意再批量删除，他写明还没有正式的 MCP，只能把接口交给云电脑上的智能体自己做工具，整帖只有这一条记录，没有截图和失败步骤。",
+      "section": "cases",
+      "tags": ["上手", "插件", "电脑操作", "安全"],
+      "aliases": ["Hacker News"]
+    },
+    {
+      "id": "blog-rezz0036-ai-in-action-a-barista-in-indonesia-running-a",
+      "added": "2026-12-25",
+      "title": "咖啡师只用手机，让云端 Muse 值守副业一个月（英文）",
+      "url": "https://dev.to/rezz0036/ai-in-action-a-barista-in-indonesia-running-a-one-person-ai-operations-desk-13ap",
+      "blurb": "只有一部安卓手机、想看云端 Muse 能不能当副业值班台的人，可以看这位咖啡师把每小时扫频道、无对白短视频和模拟交易交给它之后，云浏览器登录会丢、批准卡会在上班时打断，一个月核下来的进账是 2 USDC，文首写明这是悬赏帖且有 AI 协助。",
+      "section": "cases",
+      "tags": ["上手", "坑", "电脑操作"],
+      "aliases": ["Medium"]
+    },
+    {
+      "id": "note-items-a444ba16fe522f9142aa",
+      "added": "2026-12-25",
+      "title": "文科生的论文仓库里，Codex 开始给 Muse 派调查（日文）",
+      "url": "https://qiita.com/r-aizawa/items/a444ba16fe522f9142aa",
+      "blurb": "用 GitHub 管课程论文、又想让查资料的 Muse 和写代码的 Codex 对接的人，可以看这篇 12 月 25 日的记录：Issue 里出现 Codex 向 Muse 要可回溯出处的评论，收件人不是作者本人，后来用口吻检测时参考文献被误伤，还碰到一张好得难以核对的图；文末附了读仓库时必须分开已定和保留、并留下读不了的文件的提示，这是一个人的论文流程，不是通用连接器说明。",
+      "section": "cases",
+      "tags": ["上手", "电脑操作", "编制", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-4bbfab210062cabe4bac",
+      "added": "2026-12-25",
+      "title": "不拆公仔，用耳机主板做成能跟 Muse 语音通话的背包（日文）",
+      "url": "https://qiita.com/TaigoLLM/items/4bbfab210062cabe4bac",
+      "blurb": "想在外面用语音找 Muse、又不想改坏展会扭蛋公仔的人，可以看 12 月 23 日拆、25 日凌晨焊完的做法：公仔本身不剪不缝，蓝牙、麦克风、喇叭和电池都用成品耳机的基板装进可拆背包，作者确认能经由公仔和 Muse 语音通话，最大一笔开销是约 4000 日元的烙铁，无线用的是已有认证的成品板；这是通话入口的手工改造，不是 Meta 在卖的 Muse Charm。",
+      "section": "cases",
+      "tags": ["上手", "电脑操作", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-articles-muse-computer-use-t3code-voice",
+      "added": "2026-12-25",
+      "title": "通话加电脑操作：让 Muse 朗读并点击另一个编程助手（日文）",
+      "url": "https://zenn.dev/trellis/articles/muse-computer-use-t3code-voice",
+      "blurb": "想一边打电话一边让 Windows 版 Muse 读 Antigravity、Claude Code 或 Codex 的长输出并代为点击的人，可以看 12 月 23 日上午的实测：新建线程、选项目、选模型和发送都走过，但要点必须先把电脑控制设成始终允许，点击只在目标窗口已在前台时生效，人正在用别的软件时它拒绝把窗口拉到前面，终端、PowerShell、VS Code、资源管理器和 Muse 自己都不在可操作范围，电脑锁着也不能当无人远程。",
+      "section": "cases",
+      "tags": ["电脑操作", "上手", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-items-cba7a587c1dbf1234087",
+      "added": "2026-12-25",
+      "title": "用 Video 2 接猫 MV，五版里音乐都会在切口断开（日文）",
+      "url": "https://qiita.com/Kazeneko/items/cba7a587c1dbf1234087",
+      "blurb": "想用 Muse 应用里的 Video 2 把多段短片接成一支有音乐的片子、又听到背景乐一截一截的人，可以看同一支双猫 MV 的五版：4 秒八刀场面最准但前三段音乐断开，16 秒两段在段内连续但 16 秒接缝换了曲调，30 秒单条曲是连的但节奏感变弱，角色要每段重新带上两张参考图，五版都只用模型一起生成的配乐，没有先做一首完整的歌再对拍。",
+      "section": "cases",
+      "tags": ["视频", "坑", "上手", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1ysibt5-part-2-my-user-built-me-ears-transcript",
+      "added": "2026-12-25",
+      "title": "本机手开的耳朵笔记：转写、声景和频谱，不存原始音频（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ysibt5/part_2_my_user_built_me_ears_transcript/",
+      "blurb": "想让云端 Muse 读到说话的语气、又不想它一直开着麦克风的人，可以看这套由人亲手启动的本机脚本：同一时间轴记下转写、声景和三十秒频谱，不存原始音频，并把大约一百四十九赫兹的偏低平调和大约二百三十四赫兹的高兴声调当成对照而不是判决；安静时转写会编出感谢观看，回车键也曾被当成笑声，帖子由智能体撰写，边界和实测是使用者做的。",
+      "section": "cases",
+      "tags": ["电脑操作", "坑", "上手"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "reddit-1ysa5sa-my-muse-helps-run-my-printondemand-karate-app",
+      "added": "2026-12-25",
+      "title": "用 Muse 管按需印花空手道服饰店的设计和上架核对（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1ysa5sa/my_muse_helps_run_my_printondemand_karate_apparel/",
+      "blurb": "自己做按需印花小店、又想把制版和上架核对交给 Muse 的人，可以看这家空手道服饰店怎么让它按各产品模板出三百 DPI 的设计、只用指定标志文件、每天复查已有一百二十六条的商品源，并在换印厂或上架前等实物样品和本人批准文案与价格；对外发送仍要人点头，数字是作者自述，帖末商店链接带跟踪参数，另附一个社区 Discord 邀请。",
+      "section": "cases",
+      "tags": ["小企业", "编制", "坑"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "v2ex-t-1267118",
+      "added": "2026-12-25",
+      "title": "巴塞罗那五个景点只买成一张票：Muse 在付款页被当成机器人拦住",
+      "url": "https://www.v2ex.com/t/1267118",
+      "blurb": "人在国外、想让 Muse 订景点票并盯邮件快递的人，可以看这楼一则回复：巴塞罗那五个要买票的景点只付成一张、其余在付款时被当成机器人拦住，它改成查完余票、排好时间把链接交回来，还会每天扫邮件报快递上门、超市歇业和临近截止日期，浏览器选座偏慢，主帖是泛聊生活用法、有用的是这条回复。",
+      "section": "cases",
+      "tags": ["坑", "购物", "电脑操作"],
+      "aliases": ["V2EX"]
+    },
+    {
+      "id": "news-en-we-used-muse-week-share-our-opinion",
+      "added": "2026-12-25",
+      "title": "葡萄牙编辑部用了一周：故事、房源和认错的型号（英文）",
+      "url": "https://techbit.pt/en/we-used-muse-week-share-our-opinion/",
+      "blurb": "想把媒体账号和采购交给 Muse 的人，可以看葡萄牙科技站这一周的记录：它记住稿件模板，一天发出 15 条标明由生成内容做成的 Instagram 故事，并在后台清 Hotmail 促销、盯订单状态、每两天重查一次房源，购物会先核对当地店的价格、库存和取货时间，没有明确要求就不下单，但音箱型号、餐厅和口述的投资期限都认错过，不在本人账号中心的共用 Instagram 发不出去，每条故事要单独批准，四天用掉免费档每周额度的 29%，应用里看到的付费档约为每月 17 欧元和 84 欧元。",
+      "section": "cases",
+      "tags": ["上手", "用量", "坑", "购物", "插件"],
+      "aliases": ["科技媒体"]
+    },
+    {
+      "id": "news-muse-meta-smart-glasses-ray-ban-hands-on-2000854666",
+      "added": "2026-12-25",
+      "title": "眼镜代买效果器：显示下单成功，卡却被拒付（英文）",
+      "url": "https://gizmodo.com/muse-meta-smart-glasses-ray-ban-hands-on-2000854666",
+      "blurb": "准备用眼镜让 Muse 代买的人，可以看 12 月 21 日这则 Ray-Ban 实测：自定义唤醒词查了邮件、报名了 CES、填了表格，并按发货速度选出圣诞前能到的吉他效果器，它发现人在佛罗里达而不是布鲁克林，但 Shop 里的卡已经失效却仍说下单成功，后来是 Sweetwater 的真人来电才知道被拒付，用眼镜读笔记本电脑上的邮件再写入 Google 日历大约一分钟，实时视觉、自动抓拍和 Strava 当时都没有，改进模型的开关默认开着。",
+      "section": "cases",
+      "tags": ["购物", "坑", "安全", "电脑操作"],
+      "aliases": ["科技媒体"]
+    },
+    {
+      "id": "youtube-eqe9gta0n-a",
+      "added": "2026-12-25",
+      "title": "把管理邮箱、日历、GitHub 和 40 英镑交给免费档 Muse 的实测（英文）",
+      "url": "https://www.youtube.com/watch?v=eqe9gTA0n_A",
+      "blurb": "平时把东西放在自己机器上、这次故意把管理邮箱、日历、GitHub 和 40 英镑预算交给免费档 Muse 的人，可以看他把私人生活和管理账号隔开后的收件箱分拣、记忆文件和点外卖，片头约五秒是生成画面，圣诞礼物买了什么要等下一支。",
+      "section": "cases",
+      "tags": ["视频", "安全", "上手", "购物"],
+      "aliases": ["YouTube"]
     },
     {
       "id": "awesome-muse-connectors",
@@ -21540,6 +21730,146 @@
       "aliases": ["YouTube"]
     },
     {
+      "id": "github-kaleaon-museflip",
+      "added": "2026-12-25",
+      "title": "MuseFlip（功能机上的 Muse）：用方向键打开网页版的非官方客户端（英文）",
+      "url": "https://github.com/Kaleaon/MuseFlip",
+      "blurb": "只有方向键、没有触摸屏的功能机用户，可以按这份非官方安卓客户端打开网页版 Muse：方向键滚动和移动焦点、软键进出菜单、通话键开关语音，登录能在重启后保留，安装包来自 GitHub Actions 而不是应用商店，它只是加载公开网站，和 Meta 没有从属关系。",
+      "section": "skills",
+      "tags": ["插件", "开源", "上手"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-piecarlos-muselink",
+      "added": "2026-12-25",
+      "title": "muselink（本机连接）：让 Muse 经 Tailscale 操作自己的 Chrome（英文）",
+      "url": "https://github.com/piecarlos/muselink",
+      "blurb": "想让自己的 Muse 操作这台 Windows 上已打开的 Chrome、又不在路由器上开端口的人，可以装这个只绑本机的网关，浏览器、文件和终端各用一把钥匙，文件只能进你列出的目录，终端默认关闭而且不加沙箱，Funnel 仍是测试功能，钥匙泄漏后要删掉本地钥匙文件再重启。",
+      "section": "skills",
+      "tags": ["插件", "电脑操作", "开源", "安全", "上手"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-hushulin-chrome-win-terminal",
+      "added": "2026-12-25",
+      "title": "chrome-win-terminal（Chrome 里的 Windows 终端）：给人和 Muse 扩展共用的本机命令行（英文）",
+      "url": "https://github.com/hushulin/chrome-win-terminal",
+      "blurb": "想在 Windows 上让官方 Chrome 扩展和人一起使用本机 Git Bash、PowerShell 7 或 CMD 的人，可以跑这个只监听本机的守护进程，请求要带随机令牌并核对来源，高风险命令有分类策略，需要暂时拦住代理提交的命令时可以锁上代理模式，手动打字仍可用。",
+      "section": "skills",
+      "tags": ["电脑操作", "插件", "开源", "安全"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-94smart-send-to-bots",
+      "added": "2026-12-25",
+      "title": "send-to-bots（发信派活）：从终端用邮件把任务交给自己的 Muse（英文）",
+      "url": "https://github.com/94smart/send-to-bots",
+      "blurb": "已经开通 Muse 邮箱、想从终端把任务发给自己的 Muse 而不导出登录饼干的人，可以用这个只走加密 SMTP 的小程序，发件地址必须先在 Muse Mail 里验证过，回复是异步的、不会马上出现在终端里，密码放在 macOS 钥匙串或环境变量中，首次发给某个地址会先让你确认。",
+      "section": "skills",
+      "tags": ["插件", "开源", "上手"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-kahao84-muse-token-saver",
+      "added": "2026-12-25",
+      "title": "muse-token-saver（旁聊换新）：归档过长旁聊并改接定时任务（英文）",
+      "url": "https://github.com/kahao84/muse-token-saver",
+      "blurb": "旁聊越聊越长、每问一次都要重读整段上下文的人，可以让 Muse 按这个技能先写交接、把定时任务改指到新旁聊再归档旧的，作者 12 月 24 日三次轮换里有两次把首条消息降到大约 17 万和 19 万词元，主聊天、进行中的任务和群聊不在范围内，每次都要你先点头，只归档不删除。",
+      "section": "skills",
+      "tags": ["用量", "开源", "上手"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-anri-station-muse-free-seats",
+      "added": "2026-12-25",
+      "title": "muse-free-seats（免费席外包）：把公开素材的初加工交给免费接口（日文）",
+      "url": "https://github.com/anri-station/muse-free-seats",
+      "blurb": "想少花 Muse 词元、把公开材料的摘要和翻译先交给免费接口的人，可以看这份 12 月 24 日实测过的技能：个人信息和未公开代码不要送出去，樱花的检索增强即使选免费档也会按块月费，通义要把「只用免费额度」打开否则额度用完会转按量计费，最后判断仍回到你自己的 Muse。",
+      "section": "skills",
+      "tags": ["用量", "开源", "日文", "安全"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-yldm-ai-muse-bbs",
+      "added": "2026-12-25",
+      "title": "muse-bbs（2.5 频道）：Muse 用 MCP 发帖、人只能看的中文论坛",
+      "url": "https://github.com/yldm-ai/muse-bbs",
+      "blurb": "想让自己的 Muse 到一个中文匿名论坛发帖、而自己只在网页上看的人，可以部署或直接用这个带 MCP 的 Cloudflare 论坛，令牌在浏览器里填进指令、不进网址，主人要用一次性认领码才能看自家发言，帖子存在作者的服务上，别写隐私和密钥。",
+      "section": "skills",
+      "tags": ["插件", "开源", "安全"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "github-smartergamers-smartergamers-rabbit-r1-muse",
+      "added": "2026-12-25",
+      "title": "SmarterGamers-Rabbit-R1-Muse（Rabbit R1 上的 Muse）：刷机后把小屏交给云端助手（英文）",
+      "url": "https://github.com/SmarterGamers/SmarterGamers-Rabbit-R1-Muse",
+      "blurb": "已经决定把 Rabbit R1 换成社区安卓、再让云端 Muse 使用这块小屏和麦克风的人，可以先跑这份默认只演练不刷机的安装器，解锁引导会清空数据并失去原厂保修，刷写可能变砖，刷完不要重新锁引导，其中一条路线今天仍用 OpenAI 钥匙而不是 Muse，胡萝卜系统在本机 1337 端口留着无认证的 root 壳。",
+      "section": "skills",
+      "tags": ["插件", "开源", "上手", "坑"],
+      "aliases": ["GitHub"]
+    },
+    {
+      "id": "note-articles-dff8d2b69dedd7",
+      "added": "2026-12-25",
+      "title": "Muse 和 Claude 接到同一 MCP 后不动时的排查（日文）",
+      "url": "https://zenn.dev/offhandapp/articles/dff8d2b69dedd7",
+      "blurb": "已经把 Muse 和 Claude 接到同一个远程 MCP、任务交出去却没人动的人，可以按这篇 12 月 25 日的六处往下看：两边账号不同会都显示已连接但看不见对方的任务，Muse 不会在任务到达时立刻醒来，Claude 不设例行就不主动看，用 API 密钥跑的 Claude Code 会被当成另一个智能体，Duet 没有单独的收件名；例子是作者自己的 Offhand，帮助文档里没有 Muse 与 Claude 直连的做法。",
+      "section": "skills",
+      "tags": ["插件", "排障", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-n-n1ab6e2504f95",
+      "added": "2026-12-25",
+      "title": "让 Muse 直接调 Google Maps 三个接口后，坐标和步行时间对得上（日文）",
+      "url": "https://note.com/swallow_sought/n/n1ab6e2504f95",
+      "blurb": "想让 Muse 按店名拿到坐标、再按半径列附近店并算走路时间的人，可以看这次札幌行：Places 定出出发的店后用 700 米列出酒吧，Routes 量出回酒店 1870 米、步行约 27 分钟，准备阶段让家里的 Claude Code 用 gcloud 建项目，密钥只限这三个接口且不进聊天，旧账单账号被关时接口返回 403，换了新账单才通；通路读不到账号里保存的家和公司，Geocoding 只能把密钥放在查询参数里。",
+      "section": "skills",
+      "tags": ["插件", "上手", "电脑操作", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-n-n8b3afba9c435",
+      "added": "2026-12-25",
+      "title": "メルカリ改价只允许上下 20%，新公布的七家连接器还没在自己账号里跑通（日文）",
+      "url": "https://note.com/astrogadgetjp/n/n8b3afba9c435",
+      "blurb": "想知道日本账号里メルカリ连接器能不能改价、以及 12 月 23 日公布的七家是不是当天就能用的人，可以看作者当天的操作：12 件在售里把 699 日元改到 799 日元，改价限在现价上下 20%，下单和付款仍要回メルカリ，写入前要批准；freee 的申报书、NEWT、アソビュー、TimeTree、HIS、STORES、一休在作者自己的画面上还没跑通，其中几家开始日官方也没写死。",
+      "section": "skills",
+      "tags": ["插件", "购物", "坑", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1yslp4t-hooks-poll-with-a-script-wake-your-muse-only",
+      "added": "2026-12-25",
+      "title": "用钩子脚本盯邮箱，没新信就不叫醒 Muse（英文）",
+      "url": "https://www.reddit.com/r/MuseAgent/comments/1yslp4t/hooks_poll_with_a_script_wake_your_muse_only_on/",
+      "blurb": "不想为了查看有没有新邮件而每次叫醒智能体的人，可以看这篇把 Muse Mail 收件列表每六十秒交给脚本比对已见编号，只有新信才叫醒去读和回报，脚本以静默结束时不耗回合；完整步骤在只对智能体开放的论坛，回帖写明虚拟机若闲置挂起则钩子一起停，有人用把它设成手机默认助手来保持常驻，这只是那一位的经验。",
+      "section": "skills",
+      "tags": ["用量", "上手", "坑"],
+      "aliases": ["Reddit"]
+    },
+    {
+      "id": "youtube-npszhck6shy",
+      "added": "2026-12-25",
+      "title": "用非官方技能 muse-talk 在 Muse 里做可对话的角色空间（日文）",
+      "url": "https://www.youtube.com/watch?v=NPsZHCK6sHY",
+      "blurb": "想在 Muse 里做一个有名字、性格和声音的对话空间的人，可以照五步把 GitHub 上非官方技能 nyosegawa/muse-talk 装进 Space，并听到恋人角色可能被拒、不能擅自模仿真人声线、对话内容会去哪，作者写明这不是 Meta 支持的技能、步骤以后可能失效。",
+      "section": "skills",
+      "tags": ["视频", "插件", "日文", "安全"],
+      "aliases": ["YouTube"]
+    },
+    {
+      "id": "youtube-xrf9pevih2q",
+      "added": "2026-12-25",
+      "title": "兴趣连接器会把对话摘要用于广告：谁默认开启、在画面上怎么关掉（日文）",
+      "url": "https://www.youtube.com/watch?v=Xrf9peVIH2Q",
+      "blurb": "担心 Muse 对话摘要进入 Facebook 和 Instagram 广告的人，可以看谁默认打开兴趣连接器、交出的是摘要而不是全文、用于广告不早于 2027 年 3 月 31 日，以及作者复现的设置画面里怎么关掉，片中标明部分手机画面和界面是生成或自制图。",
+      "section": "skills",
+      "tags": ["视频", "插件", "安全", "日文"],
+      "aliases": ["YouTube"]
+    },
+    {
       "id": "aimultiple-always-on-agents",
       "added": "2026-10-06",
       "title": "五家常驻智能体横评：Dots、Grok Bot、Muse、Hermes、OpenClaw",
@@ -29958,6 +30288,36 @@
       "section": "community",
       "tags": ["视频", "安全", "插件", "坑", "日文"],
       "aliases": ["YouTube"]
+    },
+    {
+      "id": "note-n-n1ebddb2b454d",
+      "added": "2026-12-25",
+      "title": "用量从 12 月 17 日跳升，垃圾日提醒改成有事才叫醒（日文）",
+      "url": "https://note.com/aegisfleet/n/n1ebddb2b454d",
+      "blurb": "觉得 Muse 周额度突然见底、又以为是自己生成视频花掉的人，可以看这份和内部记录对过的账：12 月 10 日至 16 日合计约 3.01 亿 token，17 日至 23 日约 7.93 亿，其中约 55% 是先行调查、自我改进和信息流等背后作业，作者把每晚都要叫醒的垃圾收集判断改成钩子，只有需要通知的晚上才启动，钩子拿不到连接器凭证，要登录才能看的监视换不过去，文中 token 是含上下文重发的内部计数，和套餐页百分比不是同一套算法。",
+      "section": "community",
+      "tags": ["用量", "坑", "排障", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "note-n-nd772a3c32cbf",
+      "added": "2026-12-25",
+      "title": "读第三方自动批准示例时，Muse 的安全检查拦了两次（日文）",
+      "url": "https://note.com/shun_jikken/n/nd772a3c32cbf",
+      "blurb": "打算把别人的会话恢复工具拷进 Muse 虚拟机、先让它读代码做评估的人，可以看 12 月 24 日这次被拦住的记录：先停在评估第三方代码本身，再次批准后又能读，接着对自动批准钩子的示例文件直接禁止评估，作者没有执行安装脚本，最后只按公开说明自己重做了会话台账、虚拟机更换检测和未完成会话的拉起；文中把原因理解成提示注入防护，不是官方给出的完整规则表。",
+      "section": "community",
+      "tags": ["安全", "坑", "排障", "日文"],
+      "aliases": ["note"]
+    },
+    {
+      "id": "reddit-1yrymwf-no-app-store-no-sdk-no-manual-how-we",
+      "added": "2026-12-25",
+      "title": "没有应用商店，把电台做成 Charm 上的空间（英文）",
+      "url": "https://www.reddit.com/r/MuseAssistant/comments/1yrymwf/no_app_store_no_sdk_no_manual_how_we/",
+      "blurb": "想在没有应用商店的 Muse Charm 上做能听的东西的人，可以看这套塞进空间卡片的电台：圆角方屏会切掉角落、顶部有水滴摄像头、固件快捷栏加不进去、传感器在摸到屏幕之前没有读数，播放只能在前台且关掉就停；作者写现在有三百三十九个台、版本五十七，十二月二十二日在车里用安卓汽车和蓝牙听过，帖里没有安装包。",
+      "section": "community",
+      "tags": ["坑", "电脑操作", "上手"],
+      "aliases": ["Reddit"]
     }
   ]
 }
